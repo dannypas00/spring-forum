@@ -1,10 +1,7 @@
 package com.dannypas00.springforum.repositories;
 
 import com.dannypas00.springforum.entities.Post;
-import org.springframework.data.repository.ListPagingAndSortingRepository;
+import org.springframework.data.jpa.repository.JpaRepository;
 
-import java.util.Optional;
-
-public interface PostRepository extends ListPagingAndSortingRepository<Post, Long> {
-
+public interface PostRepository extends JpaRepository<Post, Long> {
 }

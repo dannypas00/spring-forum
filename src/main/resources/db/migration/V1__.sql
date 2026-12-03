@@ -1,6 +1,6 @@
 CREATE TABLE post
 (
-    id      BIGINT NOT NULL,
+    id      BIGINT NOT NULL AUTO_INCREMENT,
     title   VARCHAR(255) NULL,
     content VARCHAR(255) NULL,
     CONSTRAINT pk_post PRIMARY KEY (id)
